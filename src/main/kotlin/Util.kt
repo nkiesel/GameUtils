@@ -367,3 +367,5 @@ fun primes(limit: Int): List<Int> {
 }
 
 fun Char.repeat(n: Int) = CharArray(n) { this }.concatToString()
+
+fun Any?.println() = println(this)
