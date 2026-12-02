@@ -336,8 +336,17 @@ fun String.longs(withNegative: Boolean = true) = Regex(if (withNegative) """-?\d
 infix fun Int.delta(other: Int) = (this - other).absoluteValue
 infix fun Long.delta(other: Long) = (this - other).absoluteValue
 
-fun List<Int>.product() = reduceOrNull(Int::times) ?: 0
-fun List<Long>.product() = reduceOrNull(Long::times) ?: 0
+fun Iterable<Int>.product(): Int = reduceOrNull(Int::times) ?: 1
+fun Sequence<Int>.product(): Int = reduceOrNull(Int::times) ?: 1
+fun IntArray.product(): Int = reduceOrNull(Int::times) ?: 1
+
+fun Iterable<Long>.product(): Long = reduceOrNull(Long::times) ?: 1L
+fun Sequence<Long>.product(): Long = reduceOrNull(Long::times) ?: 1L
+fun LongArray.product(): Long = reduceOrNull(Long::times) ?: 1L
+
+fun Iterable<Double>.product(): Double = reduceOrNull(Double::times) ?: 1.0
+fun Sequence<Double>.product(): Double = reduceOrNull(Double::times) ?: 1.0
+fun DoubleArray.product(): Double = reduceOrNull(Double::times) ?: 1.0
 
 enum class Part { ONE, TWO, THREE }
 
