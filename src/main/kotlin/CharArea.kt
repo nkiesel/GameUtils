@@ -36,7 +36,7 @@ enum class Direction {
         NW -> SE
     }
 
-    companion object {
+    companion {
         operator fun invoke(char: Char) = when (char) {
             '^' -> N
             '>' -> E
@@ -109,7 +109,7 @@ data class Point(val x: Int, val y: Int) : Comparable<Point> {
 
     override fun toString(): String = "[$x,$y]"
 
-    companion object {
+    companion {
         operator fun invoke(s: String) = s.ints().let { [x, y] -> Point(x, y) }
     }
 }

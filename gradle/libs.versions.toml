@@ -1,6 +1,6 @@
 [versions]
 kotest = "6.2.7"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 plugin-versionsUpdate = "1.1.2"
 testBalloon = "1.2.0"
 

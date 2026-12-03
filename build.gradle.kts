@@ -6,7 +6,7 @@ plugins {
 }
 
 group = "nkiesel"
-version = "1.4.3"
+version = "1.5.0"
 
 publishing {
     publications {
@@ -38,6 +38,8 @@ kotlin {
                 "context-sensitive-resolution",
                 "collection-literals",
                 "name-based-destructuring=name-mismatch",
+                "companion-blocks-and-extensions",
+                "full-value-classes",
             ).map { "-X$it" }
         )
     }

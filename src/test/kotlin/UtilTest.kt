@@ -160,8 +160,10 @@ val UtilTest  by testSuite {
         gcd(101 * 3, 103 * 6) shouldBe 3
         gcd(0, 5) shouldBe 5
         gcd(5, 0) shouldBe 5
-        gcd(listOf(2, 4, 8)) shouldBe 2
-        gcdL(listOf(2L, 4L, 8L)) shouldBe 2L
+        val ints = [2, 4, 8]
+        gcd(ints) shouldBe 2
+        val longs = [2L, 4L, 8L]
+        gcd(longs) shouldBe 2L
     }
 
     test("numbers") {
@@ -179,7 +181,8 @@ val UtilTest  by testSuite {
         lcm(101, 103) shouldBe 101 * 103
         lcm(101 * 3, 103 * 6) shouldBe 101 * 103 * 6
         [2, 3, 4, 5, 6, 9, 10, 12, 100, 150].reduce { a, b -> lcm(a, b) } shouldBe 900
-        lcm(listOf(2, 3, 4, 5, 6, 9, 10, 12, 100, 150)) shouldBe 900
+        val ints = [2, 3, 4, 5, 6, 9, 10, 12, 100, 150]
+        lcm(ints) shouldBe 900
     }
 
     test("minMax") {
@@ -236,6 +239,6 @@ val UtilTest  by testSuite {
     test("primes") {
         primes(1000).size shouldBe 168
         primes(200000).size shouldBe 17984
-        primes(10) shouldBe listOf(2, 3, 5, 7)
+        primes(10) shouldBe [2, 3, 5, 7]
     }
 }

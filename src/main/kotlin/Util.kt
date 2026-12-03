@@ -152,8 +152,8 @@ class CountingMap<T>(
  */
 tailrec fun gcd(a: Int, b: Int): Int = if (b == 0) a else gcd(b, a % b)
 
-fun gcd(ints: List<Int>): Int = ints.reduce { acc, i -> gcd(acc, i) }
-
+fun gcd(ints: Iterable<Int>): Int = ints.reduce { acc, i -> gcd(acc, i) }
+fun gcd(ints: Sequence<Int>): Int = ints.reduce { acc, i -> gcd(acc, i) }
 fun gcd(ints: IntArray): Int = ints.reduce { acc, i -> gcd(acc, i) }
 
 /**
@@ -161,8 +161,8 @@ fun gcd(ints: IntArray): Int = ints.reduce { acc, i -> gcd(acc, i) }
  */
 tailrec fun gcd(a: Long, b: Long): Long = if (b == 0L) a else gcd(b, a % b)
 
-fun gcd(longs: List<Long>): Long = longs.reduce { acc, i -> gcd(acc, i) }
-
+fun gcd(longs: Iterable<Long>): Long = longs.reduce { acc, i -> gcd(acc, i) }
+fun gcd(longs: Sequence<Long>): Long = longs.reduce { acc, i -> gcd(acc, i) }
 fun gcd(longs: LongArray): Long = longs.reduce { acc, i -> gcd(acc, i) }
 
 /**
@@ -170,8 +170,8 @@ fun gcd(longs: LongArray): Long = longs.reduce { acc, i -> gcd(acc, i) }
  */
 fun lcm(a: Int, b: Int): Int = a / gcd(a, b) * b
 
-fun lcm(ints: List<Int>): Int = ints.reduce { acc, i -> lcm(acc, i) }
-
+fun lcm(ints: Iterable<Int>): Int = ints.reduce { acc, i -> lcm(acc, i) }
+fun lcm(ints: Sequence<Int>): Int = ints.reduce { acc, i -> lcm(acc, i) }
 fun lcm(ints: IntArray): Int = ints.reduce { acc, i -> lcm(acc, i) }
 
 /**
@@ -179,8 +179,8 @@ fun lcm(ints: IntArray): Int = ints.reduce { acc, i -> lcm(acc, i) }
  */
 fun lcm(a: Long, b: Long): Long = a / gcd(a, b) * b
 
-fun lcm(longs: List<Long>): Long = longs.reduce { acc, i -> lcm(acc, i) }
-
+fun lcm(longs: Iterable<Long>): Long = longs.reduce { acc, i -> lcm(acc, i) }
+fun lcm(longs: Sequence<Long>): Long = longs.reduce { acc, i -> lcm(acc, i) }
 fun lcm(longs: LongArray): Long = longs.reduce { acc, i -> lcm(acc, i) }
 
 /**
